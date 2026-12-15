@@ -2,7 +2,7 @@
 
 **Business Operations & Automation Specialist** from the Philippines. I keep customer records clean, follow-ups on time and reports easy to read, and I build practical n8n workflows that cut repetitive work.
 
-🔗 **Portfolio (interactive samples):** https://alvinray1018-oss.github.io/alvin-portfolio/
+🔗 **Portfolio (interactive samples):** https://alvinray1018-oss.github.io/alvin-portfolio/  
 💼 **LinkedIn:** https://www.linkedin.com/in/alvinraydavis/
 
 ### Background
